@@ -5,7 +5,7 @@
 
 import React, { useEffect, useRef, useState } from 'react';
 import { Property } from '../types';
-import { formatRupee } from '../utils';
+import { formatDollar } from '../utils';
 
 interface KmlMapProps {
   property?: Property | null; // If provided, shows individual property mode (centers on it)
@@ -182,7 +182,7 @@ export default function KmlMap({
     }
 
     // Determine initial center and zoom
-    let center: [number, number] = [23.3901, 85.3584]; // Ranchi center
+    let center: [number, number] = [49.1913, -122.8490]; // Surrey center
     let zoom = 13;
 
     if (property && property.coordinates) {
@@ -408,7 +408,7 @@ export default function KmlMap({
                 <span class="text-[9px] font-bold uppercase tracking-wider text-amber-600 bg-amber-50 px-2 py-0.5 rounded-md">
                   ${prop.type}
                 </span>
-                <span class="text-xs font-bold text-neutral-900">${formatRupee(prop.price)}</span>
+                <span class="text-xs font-bold text-neutral-900">${formatDollar(prop.price)}</span>
               </div>
               <h4 class="text-xs font-bold text-neutral-900 mt-1 truncate">${prop.name}</h4>
               <p class="text-[9px] text-[#6E6E73] mt-0.5 truncate">${prop.location} &bull; ${prop.sqft} sqft</p>
@@ -436,7 +436,7 @@ export default function KmlMap({
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="w-3.5 h-3.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
               </button>
 
-              <div class="absolute bottom-2 left-2 px-2 py-0.5 bg-neutral-900/90 text-white text-[10px] font-bold rounded-md">${formatRupee(prop.price)}</div>
+              <div class="absolute bottom-2 left-2 px-2 py-0.5 bg-neutral-900/90 text-white text-[10px] font-bold rounded-md">${formatDollar(prop.price)}</div>
               <div class="absolute top-2 left-2 px-1.5 py-0.5 bg-amber-500 text-white text-[7px] font-bold uppercase tracking-wider rounded-md">${prop.type}</div>
             </div>
             <div class="p-3 space-y-2 text-left">
@@ -548,7 +548,7 @@ export default function KmlMap({
                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" class="w-3.5 h-3.5"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
               </button>
 
-              <div class="absolute bottom-2 left-2 px-2 py-0.5 bg-neutral-900/90 text-white text-[10px] font-bold rounded-md">${formatRupee(property.price)}</div>
+              <div class="absolute bottom-2 left-2 px-2 py-0.5 bg-neutral-900/90 text-white text-[10px] font-bold rounded-md">${formatDollar(property.price)}</div>
               <div class="absolute top-2 left-2 px-1.5 py-0.5 bg-amber-500 text-white text-[7px] font-bold uppercase tracking-wider rounded-md">${property.type}</div>
             </div>
             <div class="p-3 space-y-2 text-left">
@@ -626,7 +626,7 @@ export default function KmlMap({
         <div className="hidden lg:flex absolute top-4 left-4 right-4 z-20 bg-white/95 backdrop-blur-xs border border-neutral-200 shadow-md rounded-2xl p-4 items-center justify-between gap-4">
           <div className="min-w-0">
             <h4 className="text-xs font-bold text-neutral-900 truncate">{property.name}</h4>
-            <p className="text-[10px] font-bold text-[#B08968] mt-0.5">{formatRupee(property.price)}</p>
+            <p className="text-[10px] font-bold text-[#B08968] mt-0.5">{formatDollar(property.price)}</p>
           </div>
           <div className="flex items-center gap-2.5 flex-shrink-0">
             <button

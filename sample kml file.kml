@@ -171,10 +171,10 @@
 		</Pair>
 	</StyleMap>
 	<Placemark id="0292507E463FF6D34C6E">
-		<name>Prarthana Ecoville</name>
+		<name>Crescent Heights Community</name>
 		<LookAt>
-			<longitude>85.35839919999999</longitude>
-			<latitude>23.3901081</latitude>
+			<longitude>-122.8250</longitude>
+			<latitude>49.0520</latitude>
 			<altitude>0</altitude>
 			<heading>0</heading>
 			<tilt>0</tilt>
@@ -185,14 +185,14 @@
 		<styleUrl>#__managed_style_0D8138A6883FF6D44A79</styleUrl>
 		<Point>
 			<altitudeMode>relativeToGround</altitudeMode>
-			<coordinates>85.3583991,23.3901082,0</coordinates>
+			<coordinates>-122.8250,49.0520,0</coordinates>
 		</Point>
 	</Placemark>
 	<Placemark id="00B069B9413FF6D4E197">
-		<name>Bhagwan Mahavir Manipal Hospital</name>
+		<name>Surrey Memorial Hospital</name>
 		<LookAt>
-			<longitude>85.3779205</longitude>
-			<latitude>23.3959833</latitude>
+			<longitude>-122.8020</longitude>
+			<latitude>49.1865</latitude>
 			<altitude>0</altitude>
 			<heading>0</heading>
 			<tilt>0</tilt>
@@ -203,14 +203,14 @@
 		<styleUrl>#__managed_style_09C74849033FF6D526D3</styleUrl>
 		<Point>
 			<altitudeMode>relativeToGround</altitudeMode>
-			<coordinates>85.3779205,23.3959833,0</coordinates>
+			<coordinates>-122.8020,49.1865,0</coordinates>
 		</Point>
 	</Placemark>
 	<Placemark id="0B266D28553FF6D58A38">
-		<name>Surendranath Centenary School</name>
+		<name>Guildford Park Secondary School</name>
 		<LookAt>
-			<longitude>85.3685895</longitude>
-			<latitude>23.3843823</latitude>
+			<longitude>-122.7960</longitude>
+			<latitude>49.1920</latitude>
 			<altitude>0</altitude>
 			<heading>0</heading>
 			<tilt>0</tilt>
@@ -221,7 +221,7 @@
 		<styleUrl>#__managed_style_03AB01CC9E3FF6D65FE9</styleUrl>
 		<Point>
 			<altitudeMode>relativeToGround</altitudeMode>
-			<coordinates>85.36866379999999,23.3843273,0</coordinates>
+			<coordinates>-122.7960,49.1920,0</coordinates>
 		</Point>
 	</Placemark>
 </Document>

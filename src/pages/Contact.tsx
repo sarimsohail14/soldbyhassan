@@ -74,12 +74,12 @@ export default function Contact() {
             </div>
             <h4 className="font-display font-bold text-[#1D1D1F] mb-2 text-lg">Headquarters</h4>
             <a 
-              href="https://jsdl.in/DT-51AI2UI6MM2" 
+              href="https://maps.google.com/?q=Suite+100,+15300+104+Ave,+Surrey,+BC+V3R+1N5,+Canada" 
               target="_blank" 
               rel="noopener noreferrer" 
               className="text-[#6E6E73] text-sm leading-relaxed hover:text-[#1D1D1F] transition hover:underline block"
             >
-              1st Floor, Shristi Complex, Opposite Santevita Hospital, Old H.B Road, Firayalal Chowk, Ranchi - 834001, Jharkhand
+              {AGENT_INFO.address}
             </a>
           </ScrollReveal>
 

@@ -97,22 +97,22 @@ function getDefaultPlacemarks(): KmlPlacemark[] {
   return [
     {
       id: '0292507E463FF6D34C6E',
-      name: 'Prarthana Ecoville',
-      coordinates: [23.3901082, 85.3583991],
+      name: 'Crescent Heights Community',
+      coordinates: [49.0520, -122.8250],
       category: 'residential',
       description: 'Premium Residential Community Project'
     },
     {
       id: '00B069B9413FF6D4E197',
-      name: 'Bhagwan Mahavir Manipal Hospital',
-      coordinates: [23.3959833, 85.3779205],
+      name: 'Surrey Memorial Hospital',
+      coordinates: [49.1865, -122.8020],
       category: 'hospital',
       description: 'Nearby Medical & Healthcare Facility'
     },
     {
       id: '0B266D28553FF6D58A38',
-      name: 'Surendranath Centenary School',
-      coordinates: [23.3843273, 85.3686638],
+      name: 'Guildford Park Secondary School',
+      coordinates: [49.1920, -122.7960],
       category: 'school',
       description: 'Reputed Educational Institution'
     }

@@ -4,12 +4,12 @@
  */
 
 import React, { useState, useEffect } from 'react';
-import { SlidersHorizontal, MapPin, Building, IndianRupee, BedDouble, RefreshCw } from 'lucide-react';
+import { SlidersHorizontal, MapPin, Building, DollarSign, BedDouble, RefreshCw } from 'lucide-react';
 import { PROPERTIES } from '../data';
 import { Property } from '../types';
 import ScrollReveal from '../components/ScrollReveal';
 import MortgageCalculator from '../components/MortgageCalculator';
-import { formatRupee } from '../utils';
+import { formatDollar } from '../utils';
 
 interface BuyProps {
   filters: {
@@ -140,11 +140,11 @@ export default function Buy({ filters, setFilters, onEnquiryClick, onViewPropert
                 className="w-full pl-3 pr-8 py-2 bg-transparent text-[#1D1D1F] focus:outline-none appearance-none font-medium cursor-pointer"
               >
                 <option value="">All Price Limits</option>
-                <option value="0-150000000">Below ₹15 Cr</option>
-                <option value="150000000-500000000">₹15 Cr - ₹50 Cr</option>
-                <option value="500000000-10000000000">₹50 Cr+</option>
+                <option value="0-1500000">Below $1.5M</option>
+                <option value="1500000-3000000">$1.5M - $3M</option>
+                <option value="3000000-100000000">$3M+</option>
               </select>
-              <IndianRupee className="absolute right-2.5 top-2.5 w-3.5 h-3.5 text-[#6E6E73] pointer-events-none" />
+              <DollarSign className="absolute right-2.5 top-2.5 w-3.5 h-3.5 text-[#6E6E73] pointer-events-none" />
             </div>
 
             {/* Bedroom Selector */}
@@ -228,7 +228,7 @@ export default function Buy({ filters, setFilters, onEnquiryClick, onViewPropert
                             {property.name}
                           </h3>
                           <span className="text-lg font-bold text-[#1D1D1F] shrink-0">
-                            {formatRupee(property.price)}
+                            {formatDollar(property.price)}
                           </span>
                         </div>
                         <p className="text-sm text-[#6E6E73] mb-4">

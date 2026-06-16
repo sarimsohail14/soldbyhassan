@@ -34,12 +34,12 @@ export default function Footer({ setActivePage }: FooterProps) {
           <div className="md:col-span-5 space-y-4">
             <button
               onClick={() => handleItemClick('home')}
-              className="text-sm font-display font-bold tracking-[0.25em] text-white uppercase text-left group"
+              className="text-sm font-display font-extrabold tracking-[0.25em] text-white uppercase text-left group"
             >
-              Ranchi Brothers
+              Sold by Hassan
             </button>
             <p className="text-xs text-[#86868B] max-w-sm leading-relaxed">
-              Ranchi Brothers Estate helps clients buy and sell luxury homes. We offer careful planning, complete privacy, and a trusted service.
+              Sold by Hassan helps clients buy and sell luxury homes. We offer careful planning, complete privacy, and a trusted service.
             </p>
           </div>
 
@@ -99,9 +99,9 @@ export default function Footer({ setActivePage }: FooterProps) {
         {/* Bottom copyright block */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6 text-[#86868B] text-[11px]">
           <div className="space-y-1 text-center sm:text-left">
-            <p>&copy; {currentYear} Ranchi Brothers Estate. All rights reserved.</p>
+            <p>&copy; {currentYear} Sold by Hassan. All rights reserved.</p>
             <p className="opacity-80">
-              Licensing credentials: RERA Registered &bull; Subject to non-disclosure compliance requirements.
+              Licensing credentials: Licensed BC Real Estate Professional &bull; Subject to non-disclosure compliance requirements.
             </p>
           </div>
 

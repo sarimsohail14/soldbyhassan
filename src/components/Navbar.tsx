@@ -6,6 +6,7 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, ArrowRight, Phone } from 'lucide-react';
 import { AGENT_INFO } from '../data';
+import logoImg from '../assets/logo.jpg';
 
 interface NavbarProps {
   activePage: string;
@@ -58,13 +59,11 @@ export default function Navbar({ activePage, setActivePage }: NavbarProps) {
         {/* Logo */}
         <button
           onClick={() => handleNavClick('home')}
-          className="flex items-baseline gap-2 focus:outline-none cursor-pointer group"
+          className="flex items-center gap-2.5 focus:outline-none cursor-pointer group"
         >
-          <span className="text-xl font-display font-bold tracking-tighter text-[#1D1D1F] uppercase transition group-hover:opacity-75">
-            Ranchi Brothers
-          </span>
-          <span className="text-[10px] uppercase font-bold tracking-wider text-[#6E6E73] border-l border-[#D2D2D7] pl-2 hidden sm:inline">
-            Estate
+          <img src={logoImg} alt="Sold by Hassan Logo" className="h-9 w-auto object-contain rounded-md" />
+          <span className="text-lg font-display font-extrabold tracking-tight text-[#1D1D1F] transition group-hover:opacity-75 uppercase">
+            Sold by Hassan
           </span>
         </button>
 
@@ -137,7 +136,7 @@ export default function Navbar({ activePage, setActivePage }: NavbarProps) {
               <span>Call Professional: {AGENT_INFO.phone}</span>
             </a>
             <p className="text-[10px] text-center text-[#6E6E73] uppercase tracking-widest pt-2">
-              Ranchi &bull; Hinoo &bull; Jharkhand
+              Surrey &bull; British Columbia &bull; Canada
             </p>
           </div>
         </div>

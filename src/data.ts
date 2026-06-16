@@ -4,24 +4,25 @@
  */
 
 import { Property, Testimonial, Neighborhood, TeamMember } from './types';
+import hassanPhoto from './assets/hassan.png';
 
 export const AGENT_INFO = {
-  name: "Om Prakash",
-  title: "Principal Partner & Luxury Broker",
-  email: "contact@ranchibrothersestate.com",
-  phone: "+91 84603 76373",
-  address: "1st Floor, Shristi Complex, Opposite Santevita Hospital, Old H.B Road, Firayalal Chowk, Ranchi-834001, Jharkhand",
-  bio: "Om Prakash has over 15 years of experience helping clients buy and sell luxury homes in Ranchi and other big cities. He is known for his honest advice, deep market knowledge, and excellent service. He makes the process simple, safe, and stress-free for everyone.",
-  photo: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=800&auto=format&fit=crop"
+  name: "Hassan Kothiwala",
+  title: "Managing Partner & Realtor",
+  email: "contact@soldbyhassan.com",
+  phone: "+1 (778) 386-0718",
+  address: "Suite 100, 15300 104 Ave, Surrey, BC V3R 1N5, Canada",
+  bio: "Hassan Kothiwala has over 15 years of experience helping clients buy and sell luxury homes in Surrey and Greater Vancouver. He is known for his honest advice, deep market knowledge, and excellent service. He makes the process simple, safe, and stress-free for everyone.",
+  photo: hassanPhoto
 };
 
 export const PROPERTIES: Property[] = [
   {
     id: "prop-1",
     name: "The Glass Pavilion",
-    price: 35000000, // ₹3.5 Cr
-    location: "Kanke",
-    address: "Kanke Road, Opposite Kanke Dam, Ranchi, Jharkhand 834006",
+    price: 3500000, // $3.5M
+    location: "South Surrey",
+    address: "12455 Crescent Road, Surrey, BC V4P 1M5",
     type: "villa",
     beds: 5,
     baths: 6.5,
@@ -29,123 +30,123 @@ export const PROPERTIES: Property[] = [
     image: "https://images.unsplash.com/photo-1613490493576-7fde63acd811?q=80&w=1200&auto=format&fit=crop",
     description: "The Glass Pavilion is a beautiful modern home with huge glass windows and a strong steel design. It lets in lots of natural light and has a smooth flow between the indoor rooms and the outdoor garden.",
     featured: true,
-    coordinates: [23.3941, 85.3195],
+    coordinates: [49.0520, -122.8250],
     amenities: [
-      { id: "p1-a1", name: "Kanke Dam Park", type: "park", coordinates: [23.3955, 85.3210], distance: "0.3 km" },
-      { id: "p1-a2", name: "DAV Public School Kanke", type: "school", coordinates: [23.3925, 85.3165], distance: "0.5 km" },
-      { id: "p1-a3", name: "Ranchi Rock Garden", type: "park", coordinates: [23.3970, 85.3235], distance: "0.6 km" },
-      { id: "p1-a4", name: "HP Petrol Pump", type: "fuel", coordinates: [23.3910, 85.3180], distance: "0.4 km" },
-      { id: "p1-a5", name: "Kanke Resort Restaurant", type: "restaurant", coordinates: [23.3985, 85.3150], distance: "0.7 km" }
+      { id: "p1-a1", name: "Crescent Park", type: "park", coordinates: [49.0560, -122.8210], distance: "0.5 km" },
+      { id: "p1-a2", name: "Elgin Park Secondary School", type: "school", coordinates: [49.0510, -122.8220], distance: "0.3 km" },
+      { id: "p1-a3", name: "Redwood Park", type: "park", coordinates: [49.0535, -122.8285], distance: "0.4 km" },
+      { id: "p1-a4", name: "Chevron Gas Station", type: "fuel", coordinates: [49.0490, -122.8290], distance: "0.6 km" },
+      { id: "p1-a5", name: "Crescent Beach Bistro", type: "restaurant", coordinates: [49.0550, -122.8300], distance: "0.7 km" }
     ]
   },
   {
     id: "prop-2",
     name: "The Timberline Loft",
-    price: 12500000, // ₹1.25 Cr
-    location: "Bariatu",
-    address: "742 Bariatu Road, Near RIMS, Ranchi, Jharkhand 834009",
+    price: 1250000, // $1.25M
+    location: "Guildford",
+    address: "15152 104 Ave, Surrey, BC V3R 0S7",
     type: "apartment",
     beds: 2,
     baths: 2,
     sqft: 1850,
     image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop",
-    description: "This premium double-story penthouse features beautiful wooden frames, high-quality floors, and large windows that offer amazing views of Ranchi's green tree tops.",
+    description: "This premium double-story penthouse features beautiful wooden frames, high-quality floors, and large windows that offer amazing views of Surrey's green tree tops.",
     featured: true,
-    coordinates: [23.3892, 85.3596],
+    coordinates: [49.1892, -122.7996],
     amenities: [
-      { id: "p2-a1", name: "RIMS Hospital", type: "hospital", coordinates: [23.3865, 85.3570], distance: "0.5 km" },
-      { id: "p2-a2", name: "Surendranath Centenary School", type: "school", coordinates: [23.3920, 85.3620], distance: "0.6 km" },
-      { id: "p2-a3", name: "Bariatu Park", type: "park", coordinates: [23.3875, 85.3615], distance: "0.3 km" },
-      { id: "p2-a4", name: "Indian Oil Petrol Pump", type: "fuel", coordinates: [23.3905, 85.3580], distance: "0.2 km" },
-      { id: "p2-a5", name: "Oxygen Park", type: "park", coordinates: [23.3810, 85.3510], distance: "1.2 km" }
+      { id: "p2-a1", name: "Surrey Memorial Hospital", type: "hospital", coordinates: [49.1865, -122.8020], distance: "0.5 km" },
+      { id: "p2-a2", name: "Guildford Park Secondary School", type: "school", coordinates: [49.1920, -122.7960], distance: "0.6 km" },
+      { id: "p2-a3", name: "Green Timbers Urban Forest", type: "park", coordinates: [49.1875, -122.7945], distance: "0.3 km" },
+      { id: "p2-a4", name: "Shell Gas Station", type: "fuel", coordinates: [49.1905, -122.8010], distance: "0.2 km" },
+      { id: "p2-a5", name: "Bear Creek Park", type: "park", coordinates: [49.1750, -122.8100], distance: "1.2 km" }
     ]
   },
   {
     id: "prop-3",
     name: "The Crestview Estate",
-    price: 45000000, // ₹4.5 Cr
-    location: "Morabadi",
-    address: "24 Morabadi Ground Marg, Ranchi, Jharkhand 834008",
+    price: 4500000, // $4.5M
+    location: "Cloverdale",
+    address: "17750 Highway 10, Surrey, BC V3S 1C7",
     type: "villa",
     beds: 6,
     baths: 8,
     sqft: 9400,
     image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?q=80&w=1200&auto=format&fit=crop",
-    description: "A large, modern home located in a secure VIP area of Morabadi. It features high concrete walls, sliding glass doors, and a private basement room for art displays.",
+    description: "A large, modern home located in a secure VIP area of Cloverdale. It features high concrete walls, sliding glass doors, and a private basement room for art displays.",
     featured: true,
-    coordinates: [23.3881, 85.3347],
+    coordinates: [49.1221, -122.7347],
     amenities: [
-      { id: "p3-a1", name: "Morabadi Ground & Park", type: "park", coordinates: [23.3860, 85.3325], distance: "0.4 km" },
-      { id: "p3-a2", name: "Dr. Shyama Prasad Mukherjee University", type: "school", coordinates: [23.3850, 85.3370], distance: "0.5 km" },
-      { id: "p3-a3", name: "Nucleus Mall", type: "mall", coordinates: [23.3765, 85.3315], distance: "1.4 km" },
-      { id: "p3-a4", name: "Morabadi Walkers Park", type: "park", coordinates: [23.3900, 85.3330], distance: "0.3 km" },
-      { id: "p3-a5", name: "Hotwar State Museum Restaurant", type: "restaurant", coordinates: [23.3925, 85.3395], distance: "0.7 km" }
+      { id: "p3-a1", name: "Cloverdale Athletic Park", type: "park", coordinates: [49.1260, -122.7325], distance: "0.4 km" },
+      { id: "p3-a2", name: "Kwantlen Polytechnic University (KPU)", type: "school", coordinates: [49.1250, -122.7370], distance: "0.5 km" },
+      { id: "p3-a3", name: "Willowbrook Shopping Centre", type: "mall", coordinates: [49.1165, -122.7315], distance: "1.4 km" },
+      { id: "p3-a4", name: "Cloverdale Youth Park", type: "park", coordinates: [49.1200, -122.7330], distance: "0.3 km" },
+      { id: "p3-a5", name: "The Hawthorne Beer House", type: "restaurant", coordinates: [49.1225, -122.7395], distance: "0.7 km" }
     ]
   },
   {
     id: "prop-4",
     name: "The Obsidian Penthouse",
-    price: 21500000, // ₹2.15 Cr
-    location: "Lalpur",
-    address: "Circular Road, Lalpur, Ranchi, Jharkhand 834001",
+    price: 2150000, // $2.15M
+    location: "Whalley",
+    address: "13485 Central Ave, Surrey, BC V3T 0M7",
     type: "apartment",
     beds: 3,
     baths: 3.5,
     sqft: 3100,
     image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?q=80&w=1200&auto=format&fit=crop",
-    description: "A beautiful luxury apartment featuring high-quality black tiles, steel fittings, and wooden floors. It offers great views over the center of Ranchi.",
+    description: "A beautiful luxury apartment featuring high-quality black tiles, steel fittings, and wooden floors. It offers great views over the center of Surrey.",
     featured: false,
-    coordinates: [23.3719, 85.3402],
+    coordinates: [49.1889, -122.8492],
     amenities: [
-      { id: "p4-a1", name: "Firayalal Mall", type: "mall", coordinates: [23.3698, 85.3310], distance: "1.1 km" },
-      { id: "p4-a2", name: "St. Xavier's College", type: "school", coordinates: [23.3685, 85.3385], distance: "0.4 km" },
-      { id: "p4-a3", name: "Lalpur Central Market", type: "mall", coordinates: [23.3730, 85.3415], distance: "0.2 km" },
-      { id: "p4-a4", name: "Bharat Petroleum Pump", type: "fuel", coordinates: [23.3710, 85.3425], distance: "0.3 km" },
-      { id: "p4-a5", name: "Santevita Hospital", type: "hospital", coordinates: [23.3725, 85.3360], distance: "0.5 km" }
+      { id: "p4-a1", name: "Central City Shopping Centre", type: "mall", coordinates: [49.1898, -122.8480], distance: "1.1 km" },
+      { id: "p4-a2", name: "Simon Fraser University (Surrey)", type: "school", coordinates: [49.1885, -122.8475], distance: "0.4 km" },
+      { id: "p4-a3", name: "City Centre Library", type: "mall", coordinates: [49.1905, -122.8495], distance: "0.2 km" },
+      { id: "p4-a4", name: "Esso Gas Station", type: "fuel", coordinates: [49.1870, -122.8465], distance: "0.3 km" },
+      { id: "p4-a5", name: "Surrey Memorial Hospital", type: "hospital", coordinates: [49.1825, -122.8420], distance: "0.5 km" }
     ]
   },
   {
     id: "prop-5",
     name: "Sunset Ridge Manor",
-    price: 28000000, // ₹2.8 Cr
-    location: "Argora",
-    address: "88 Argora Bypass, Ranchi, Jharkhand 834002",
+    price: 2800000, // $2.8M
+    location: "Fleetwood",
+    address: "8555 160 St, Surrey, BC V4N 1G3",
     type: "villa",
     beds: 4,
     baths: 5,
     sqft: 5200,
     image: "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?q=80&w=1200&auto=format&fit=crop",
-    description: "A spacious modern home in Argora with beautiful views of Ranchi. It features a clean box-like design with soft limestone details inside.",
+    description: "A spacious modern home in Fleetwood with beautiful views of Surrey. It features a clean box-like design with soft limestone details inside.",
     featured: false,
-    coordinates: [23.3533, 85.3021],
+    coordinates: [49.1433, -122.7921],
     amenities: [
-      { id: "p5-a1", name: "Argora Housing Colony Park", type: "park", coordinates: [23.3515, 85.3045], distance: "0.3 km" },
-      { id: "p5-a2", name: "Springdale Public School", type: "school", coordinates: [23.3565, 85.2985], distance: "0.6 km" },
-      { id: "p5-a3", name: "Shell Fuel Station", type: "fuel", coordinates: [23.3550, 85.3050], distance: "0.4 km" },
-      { id: "p5-a4", name: "Argora Railway Station Market", type: "mall", coordinates: [23.3485, 85.2995], distance: "0.7 km" },
-      { id: "p5-a5", name: "Urban Pind Restaurant", type: "restaurant", coordinates: [23.3520, 85.2970], distance: "0.6 km" }
+      { id: "p5-a1", name: "Fleetwood Park", type: "park", coordinates: [49.1415, -122.7945], distance: "0.3 km" },
+      { id: "p5-a2", name: "Fleetwood Park Secondary School", type: "school", coordinates: [49.1465, -122.7885], distance: "0.6 km" },
+      { id: "p5-a3", name: "Chevron Gas Station", type: "fuel", coordinates: [49.1450, -122.7950], distance: "0.4 km" },
+      { id: "p5-a4", name: "Fleetwood Community Centre", type: "mall", coordinates: [49.1385, -122.7915], distance: "0.7 km" },
+      { id: "p5-a5", name: "Edith + Arthur Public House", type: "restaurant", coordinates: [49.1420, -122.7870], distance: "0.6 km" }
     ]
   },
   {
     id: "prop-6",
-    name: "The Zenith Damview Plot",
-    price: 9500000, // ₹95 Lakhs
-    location: "Kanke",
-    address: "Kanke Dam Ring Road, Kanke, Ranchi, Jharkhand 834006",
+    name: "The Zenith Oceanview Plot",
+    price: 950000, // $950K
+    location: "South Surrey",
+    address: "13120 Crescent Road, Surrey, BC V4P 1M5",
     type: "plot",
     beds: 0,
     baths: 0,
     sqft: 10890, // 1/4 Acre
     image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=1200&auto=format&fit=crop",
-    description: "A beautiful plot of land located right next to the Kanke Dam road. It is ready for building and comes with pre-approved design plans for a modern home.",
+    description: "A beautiful plot of land located right next to Crescent Road. It is ready for building and comes with pre-approved design plans for a modern home.",
     featured: false,
-    coordinates: [23.3980, 85.3180],
+    coordinates: [49.0580, -122.8180],
     amenities: [
-      { id: "p6-a1", name: "Kanke Dam Reservoir Park", type: "park", coordinates: [23.3941, 85.3195], distance: "0.4 km" },
-      { id: "p6-a2", name: "Birsa Agricultural University", type: "school", coordinates: [23.4020, 85.3110], distance: "0.9 km" },
-      { id: "p6-a3", name: "Kanke Road Shopping Complex", type: "mall", coordinates: [23.3950, 85.3190], distance: "0.3 km" },
-      { id: "p6-a4", name: "HP Petrol Pump", type: "fuel", coordinates: [23.3910, 85.3180], distance: "0.8 km" },
-      { id: "p6-a5", name: "Sambo River Retreat Resort", type: "restaurant", coordinates: [23.4045, 85.3210], distance: "0.9 km" }
+      { id: "p6-a1", name: "Crescent Beach Park", type: "park", coordinates: [49.0541, -122.8195], distance: "0.4 km" },
+      { id: "p6-a2", name: "Simon Fraser University", type: "school", coordinates: [49.0620, -122.8110], distance: "0.9 km" },
+      { id: "p6-a3", name: "Ocean Park Shopping Centre", type: "mall", coordinates: [49.0550, -122.8190], distance: "0.3 km" },
+      { id: "p6-a4", name: "Chevron Gas Station", type: "fuel", coordinates: [49.0510, -122.8180], distance: "0.8 km" },
+      { id: "p6-a5", name: "Crescent Beach Marina", type: "restaurant", coordinates: [49.0645, -122.8210], distance: "0.9 km" }
     ]
   }
 ];
@@ -153,23 +154,23 @@ export const PROPERTIES: Property[] = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: "test-1",
-    name: "Aarav & Riya Somani",
+    name: "Adam & Sarah Somani",
     role: "Acquired The Glass Pavilion",
-    quote: "Om Prakash works very professionally and carefully. He listened to exactly what we wanted and helped us find the perfect home without any pressure.",
+    quote: "Hassan Kothiwala works very professionally and carefully. He listened to exactly what we wanted and helped us find the perfect home without any pressure.",
     image: "https://images.unsplash.com/photo-1544005313-94ddf0286df2?q=80&w=400&auto=format&fit=crop"
   },
   {
     id: "test-2",
     name: "Vikram Sen",
-    role: "Sold Kanke Dam Penthouse",
+    role: "Sold South Surrey Penthouse",
     quote: "His presentation of our property was clean and beautiful. He found the right buyers quickly, and we sold our penthouse fast and at a great price.",
     image: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=400&auto=format&fit=crop"
   },
   {
     id: "test-3",
     name: "Dr. Rohan Kapur",
-    role: "Acquired Bariatu Duplex",
-    quote: "Buying our home through Om Prakash was very simple, clear, and easy. He is a great negotiator and kept everything private and professional.",
+    role: "Acquired Guildford Duplex",
+    quote: "Buying our home through Hassan Kothiwala was very simple, clear, and easy. He is a great negotiator and kept everything private and professional.",
     image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?q=80&w=400&auto=format&fit=crop"
   }
 ];
@@ -177,55 +178,55 @@ export const TESTIMONIALS: Testimonial[] = [
 export const NEIGHBORHOODS: Neighborhood[] = [
   {
     id: "neigh-1",
-    name: "Bariatu",
+    name: "Guildford",
     image: "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?q=80&w=600&auto=format&fit=crop",
-    description: "A popular residential area in Ranchi with modern apartment buildings, easy transport links, good schools, and top hospitals nearby.",
-    avgPrice: "₹1.2 Cr"
+    description: "A popular residential area in Surrey with modern apartment buildings, easy transport links, good schools, and top hospitals nearby.",
+    avgPrice: "$1.2M"
   },
   {
     id: "neigh-2",
-    name: "Argora",
+    name: "Fleetwood",
     image: "https://images.unsplash.com/photo-1582407947304-fd86f028f716?q=80&w=600&auto=format&fit=crop",
-    description: "A well-planned area in the center of Ranchi. It is a quiet, family-friendly neighborhood with clean parks and good roads.",
-    avgPrice: "₹95 Lakhs"
+    description: "A well-planned area in the center of Surrey. It is a quiet, family-friendly neighborhood with clean parks and good roads.",
+    avgPrice: "$950K"
   },
   {
     id: "neigh-3",
-    name: "Kanke",
+    name: "South Surrey",
     image: "https://images.unsplash.com/photo-1501785888041-af3ef285b470?q=80&w=600&auto=format&fit=crop",
-    description: "A beautiful, green area near Kanke Dam. It is one of Ranchi's best locations for building private villas close to nature.",
-    avgPrice: "₹1.8 Cr"
+    description: "A beautiful, green area near Crescent Beach. It is one of Surrey's best locations for building private villas close to nature.",
+    avgPrice: "$1.8M"
   },
   {
     id: "neigh-4",
-    name: "Morabadi",
+    name: "Cloverdale",
     image: "https://images.unsplash.com/photo-1448375240586-882707db888b?q=80&w=600&auto=format&fit=crop",
-    description: "A famous and premium residential area in Ranchi, known for its open green grounds, walking paths, and beautiful private houses.",
-    avgPrice: "₹2.2 Cr"
+    description: "A famous and premium residential area in Surrey, known for its open green grounds, walking paths, and beautiful private houses.",
+    avgPrice: "$2.2M"
   },
   {
     id: "neigh-5",
-    name: "Lalpur",
+    name: "Whalley",
     image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?q=80&w=600&auto=format&fit=crop",
-    description: "A lively area in the center of Ranchi with many markets and shops. It is popular for professionals who want to live in modern apartments close to everything.",
-    avgPrice: "₹1.1 Cr"
+    description: "A lively area in the center of Surrey with many markets and shops. It is popular for professionals who want to live in modern apartments close to everything.",
+    avgPrice: "$1.1M"
   },
   {
     id: "neigh-6",
-    name: "Harmu",
+    name: "Newton",
     image: "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?q=80&w=600&auto=format&fit=crop",
     description: "A well-established neighborhood with tree-lined streets, shopping malls, modern flats, and great public facilities.",
-    avgPrice: "₹1.4 Cr"
+    avgPrice: "$1.4M"
   }
 ];
 
 export const TEAM_MEMBERS: TeamMember[] = [
   {
     id: "team-1",
-    name: "Om Prakash",
-    role: "Founder & Principal Land Broker",
-    image: "https://images.unsplash.com/photo-1560250097-0b93528c311a?q=80&w=400&auto=format&fit=crop",
-    bio: "Om Prakash leads the firm and helps clients buy and sell properties. He specializes in private and confidential deals."
+    name: "Hassan Kothiwala",
+    role: "Founder & Managing Partner",
+    image: hassanPhoto,
+    bio: "Hassan leads the firm and helps clients buy and sell properties. He specializes in private and confidential deals in BC."
   },
   {
     id: "team-2",

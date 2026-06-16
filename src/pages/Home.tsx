@@ -5,12 +5,12 @@
 
 import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
-import { Search, MapPin, Home as HomeIcon, IndianRupee, ArrowUpRight, Lock, Compass, Award } from 'lucide-react';
+import { Search, MapPin, Home as HomeIcon, DollarSign, ArrowUpRight, Lock, Compass, Award } from 'lucide-react';
 import { PROPERTIES, TESTIMONIALS, NEIGHBORHOODS, AGENT_INFO } from '../data';
 import ScrollReveal from '../components/ScrollReveal';
 import { Property } from '../types';
 import { TestimonialsColumn } from '../components/ui/testimonials-columns-1';
-import { formatRupee } from '../utils';
+import { formatDollar } from '../utils';
 import MortgageCalculator from '../components/MortgageCalculator';
 
 interface HomeProps {
@@ -41,7 +41,7 @@ const customTestimonialsList = [
     role: "Customer Support Lead"
   },
   {
-    text: "Ranchi Brothers Estate's command of off-market listings and high-consequence asset trade is unparalleled. Highly recommended for elite level transactions.",
+    text: "Sold by Hassan's command of off-market listings and high-consequence asset trade is unparalleled. Highly recommended for elite level transactions.",
     image: "https://randomuser.me/api/portraits/men/4.jpg",
     name: "Omar Raza",
     role: "CEO"
@@ -65,13 +65,13 @@ const customTestimonialsList = [
     role: "Marketing Director"
   },
   {
-    text: "Om Prakash and his team secured off-market deals that were otherwise completely inaccessible. Absolute lock-and-key discretion throughout.",
+    text: "Hassan Kothiwala and his team secured off-market deals that were otherwise completely inaccessible. Absolute lock-and-key discretion throughout.",
     image: "https://randomuser.me/api/portraits/women/8.jpg",
     name: "Sana Sheikh",
     role: "Sales Manager"
   },
   {
-    text: "Using Ranchi Brothers Estate's private buyer catalog, our asset acquisition of the Alibaug beach villa was perfect. An exceptional masterclass of white-glove brokerage.",
+    text: "Using Sold by Hassan's private buyer catalog, our asset acquisition of the Crescent Beach villa was perfect. An exceptional masterclass of white-glove brokerage.",
     image: "https://randomuser.me/api/portraits/men/9.jpg",
     name: "Hassan Ali",
     role: "E-commerce Manager"
@@ -238,7 +238,7 @@ export default function Home({ setActivePage, setBuyFilters, onViewProperty, onV
               Find Your Perfect Home
             </h1>
             <p className="text-sm sm:text-base text-neutral-200 font-light max-w-2xl mx-auto leading-relaxed">
-              Experience Ranchi and India's finest private collection of architectural masterworks, custom estates, and off-market parcels.
+              Experience Surrey and British Columbia's finest private collection of architectural masterworks, custom estates, and off-market parcels.
             </p>
           </motion.div>
 
@@ -295,7 +295,7 @@ export default function Home({ setActivePage, setBuyFilters, onViewProperty, onV
 
             {/* Price Filter */}
             <div className="flex items-center gap-2.5 px-5 border-b md:border-b-0 pb-3 md:pb-0">
-              <IndianRupee className="w-4 h-4 text-[#6E6E73] shrink-0" />
+              <DollarSign className="w-4 h-4 text-[#6E6E73] shrink-0" />
               <div className="w-full text-left">
                 <label className="block text-[9px] uppercase tracking-widest font-bold text-[#6E6E73] mb-0.5">
                   Price Limit
@@ -306,9 +306,9 @@ export default function Home({ setActivePage, setBuyFilters, onViewProperty, onV
                   className="w-full bg-transparent text-xs text-[#1D1D1F] focus:outline-none appearance-none font-bold cursor-pointer"
                 >
                   <option className="text-[#1D1D1F]" value="">Any Range</option>
-                  <option className="text-[#1D1D1F]" value="0-150000000">Below ₹15 Cr</option>
-                  <option className="text-[#1D1D1F]" value="150000000-500000000">₹15 Cr - ₹50 Cr</option>
-                  <option className="text-[#1D1D1F]" value="500000000-10000000000">₹50 Cr+</option>
+                  <option className="text-[#1D1D1F]" value="0-1500000">Below $1.5M</option>
+                  <option className="text-[#1D1D1F]" value="1500000-3000000">$1.5M - $3M</option>
+                  <option className="text-[#1D1D1F]" value="3000000-100000000">$3M+</option>
                 </select>
               </div>
             </div>
@@ -344,7 +344,7 @@ export default function Home({ setActivePage, setBuyFilters, onViewProperty, onV
           </div>
           <div className="w-px h-8 bg-[#D2D2D7] hidden md:block" />
           <div className="space-y-1">
-            <p className="text-3xl font-display font-bold tracking-tightest">₹9,500 Cr</p>
+            <p className="text-3xl font-display font-bold tracking-tightest">$9.5B</p>
             <p className="text-[10px] uppercase tracking-widest text-[#6E6E73] font-bold">Total Volume</p>
           </div>
         </div>
@@ -519,7 +519,7 @@ export default function Home({ setActivePage, setBuyFilters, onViewProperty, onV
                         {property.name}
                       </h3>
                       <span className="text-lg font-bold text-[#1D1D1F] shrink-0">
-                        {formatRupee(property.price)}
+                        {formatDollar(property.price)}
                       </span>
                     </div>
                     <p className="text-sm text-[#6E6E73] mb-4">
@@ -734,7 +734,7 @@ export default function Home({ setActivePage, setBuyFilters, onViewProperty, onV
             {/* Left Sticky Column */}
             <div className="lg:col-span-5 lg:sticky lg:top-24 space-y-6">
               <span className="text-[11px] uppercase tracking-[0.25em] font-bold text-[#B08968] block">
-                / The Ranchi Brothers Standard
+                / The Sold by Hassan Standard
               </span>
               <h2 className="text-4xl md:text-5xl font-display font-bold tracking-tightest leading-[1.1] text-[#1D1D1F] max-w-md">
                 Why Clients Choose Us.
@@ -907,7 +907,7 @@ export default function Home({ setActivePage, setBuyFilters, onViewProperty, onV
               Top Locations
             </div>
             <h2 className="text-3xl md:text-5xl font-display font-bold tracking-tightest text-[#1D1D1F]">
-              Popular Localities in Ranchi
+              Popular Localities in Surrey
             </h2>
             <p className="text-xs text-[#6E6E73] leading-relaxed">
               Discover the most sought-after neighborhoods for your next home

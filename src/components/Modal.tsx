@@ -8,7 +8,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { X, CheckCircle, Mail, Phone, User, MessageSquare } from 'lucide-react';
 import { sendWebhookData } from './WebhookSettings';
 import { Property } from '../types';
-import { formatRupee } from '../utils';
+import { formatDollar } from '../utils';
 import KmlMap from './KmlMap';
 
 interface ModalProps {
@@ -29,7 +29,7 @@ export default function Modal({ property, isOpen, onClose }: ModalProps) {
 
   useEffect(() => {
     if (property) {
-      setMessage(`Hi Om Prakash, I am checking in regarding "${property.name}" in ${property.location}. I would love to orchestrate a private viewing.`);
+      setMessage(`Hi Hassan Kothiwala, I am checking in regarding "${property.name}" in ${property.location}. I would love to orchestrate a private viewing.`);
       setIsSuccess(false);
       setErrorMsg('');
       setActiveTab('enquiry');
@@ -146,7 +146,7 @@ export default function Modal({ property, isOpen, onClose }: ModalProps) {
                       </span>
                       <h4 className="text-lg font-display font-bold text-white tracking-tightest">{property.name}</h4>
                       <p className="text-xs text-neutral-300 mt-1">
-                        {property.location} &bull; {formatRupee(property.price)}
+                        {property.location} &bull; {formatDollar(property.price)}
                       </p>
                     </div>
                   </div>

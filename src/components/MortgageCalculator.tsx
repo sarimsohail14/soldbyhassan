@@ -4,18 +4,18 @@
  */
 
 import React, { useState, useEffect } from 'react';
-import { IndianRupee, Calendar, Percent, Landmark } from 'lucide-react';
-import { formatRupee } from '../utils';
+import { DollarSign, Calendar, Percent, Landmark } from 'lucide-react';
+import { formatDollar } from '../utils';
 
 interface MortgageCalculatorProps {
   initialPrice?: number;
 }
 
-export default function MortgageCalculator({ initialPrice = 485000000 }: MortgageCalculatorProps) {
+export default function MortgageCalculator({ initialPrice = 4850000 }: MortgageCalculatorProps) {
   const [propertyPrice, setPropertyPrice] = useState<number>(initialPrice);
   const [downPaymentPercent, setDownPaymentPercent] = useState<number>(20);
-  const [loanTenureYears, setLoanTenureYears] = useState<number>(20);
-  const [interestRatePercent, setInterestRatePercent] = useState<number>(8.5);
+  const [loanTenureYears, setLoanTenureYears] = useState<number>(25);
+  const [interestRatePercent, setInterestRatePercent] = useState<number>(5.5);
 
   const [monthlyEMI, setMonthlyEMI] = useState<number>(0);
   const [totalInterest, setTotalInterest] = useState<number>(0);
@@ -73,7 +73,7 @@ export default function MortgageCalculator({ initialPrice = 485000000 }: Mortgag
           <div className="space-y-1">
             <h3 className="text-xl font-display font-bold text-[#1D1D1F] tracking-tightest">Mortgage/Home Loan Estimator.</h3>
             <p className="text-xs text-[#6E6E73]">
-              Configure financing economics to evaluate carry costs for high-value properties in India.
+              Configure financing economics to evaluate carry costs for high-value properties in Surrey.
             </p>
           </div>
 
@@ -82,15 +82,15 @@ export default function MortgageCalculator({ initialPrice = 485000000 }: Mortgag
             <div className="space-y-1.5">
               <div className="flex justify-between items-center">
                 <label className="text-[11px] font-semibold text-[#1D1D1F] uppercase tracking-wider block">
-                  Property Price (₹)
+                  Property Price ($)
                 </label>
                 <span className="text-xs font-bold text-neutral-800 bg-[#F5F5F7] px-2 py-0.5 rounded">
-                  {formatRupee(propertyPrice)}
+                  {formatDollar(propertyPrice)}
                 </span>
               </div>
               <div className="relative">
                 <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
-                  <span className="text-[#6E6E73] text-xs font-semibold">₹</span>
+                  <span className="text-[#6E6E73] text-xs font-semibold">$</span>
                 </div>
                 <input
                   type="number"
@@ -131,7 +131,7 @@ export default function MortgageCalculator({ initialPrice = 485000000 }: Mortgag
                 />
               </div>
               <div className="flex items-center justify-between text-[11px] text-[#6E6E73] mt-1">
-                <span className="truncate">Value: {formatRupee(downPaymentAmount)}</span>
+                <span className="truncate">Value: {formatDollar(downPaymentAmount)}</span>
                 <span>{downPaymentPercent}%</span>
               </div>
             </div>
@@ -187,7 +187,7 @@ export default function MortgageCalculator({ initialPrice = 485000000 }: Mortgag
                 </select>
               </div>
               <p className="text-[10px] text-[#6E6E73] mt-1">
-                Typical timeline is 20 years for Indian high-value real estate.
+                Typical timeline is 25 years for Canadian real estate.
               </p>
             </div>
           </div>
@@ -203,7 +203,7 @@ export default function MortgageCalculator({ initialPrice = 485000000 }: Mortgag
             <div className="space-y-1">
               <span className="text-xs text-[#6E6E73] block">Estimated Monthly EMI</span>
               <h4 className="text-2xl md:text-3xl font-display font-bold text-[#1D1D1F] tracking-tightest">
-                ₹{Math.round(monthlyEMI).toLocaleString('en-IN')}
+                ${Math.round(monthlyEMI).toLocaleString('en-US')}
                 <span className="text-sm font-normal text-[#6E6E73]">/mo</span>
               </h4>
             </div>
@@ -213,22 +213,22 @@ export default function MortgageCalculator({ initialPrice = 485000000 }: Mortgag
             <div className="space-y-3">
               <div className="flex items-center justify-between text-xs">
                 <span className="text-[#6E6E73]">Principal Amount (Loan)</span>
-                <span className="font-semibold text-[#1D1D1F]">₹{Math.round(principalAmount).toLocaleString('en-IN')}</span>
+                <span className="font-semibold text-[#1D1D1F]">${Math.round(principalAmount).toLocaleString('en-US')}</span>
               </div>
               
               <div className="flex items-center justify-between text-xs">
                 <span className="text-[#6E6E73]">Down Payment</span>
-                <span className="font-semibold text-[#1D1D1F]">₹{Math.round(downPaymentAmount).toLocaleString('en-IN')}</span>
+                <span className="font-semibold text-[#1D1D1F]">${Math.round(downPaymentAmount).toLocaleString('en-US')}</span>
               </div>
 
               <div className="flex items-center justify-between text-xs">
                 <span className="text-[#6E6E73]">Total Interest Payable</span>
-                <span className="font-semibold text-[#1D1D1F]">₹{Math.round(totalInterest).toLocaleString('en-IN')}</span>
+                <span className="font-semibold text-[#1D1D1F]">${Math.round(totalInterest).toLocaleString('en-US')}</span>
               </div>
 
               <div className="flex items-center justify-between text-xs pt-1 border-t border-[#D2D2D7]/50">
                 <span className="text-[#1D1D1F] font-medium">Total Payable (Principal + Int)</span>
-                <span className="font-bold text-[#1D1D1F]">₹{Math.round(totalAmount).toLocaleString('en-IN')}</span>
+                <span className="font-bold text-[#1D1D1F]">${Math.round(totalAmount).toLocaleString('en-US')}</span>
               </div>
             </div>
           </div>
@@ -237,7 +237,7 @@ export default function MortgageCalculator({ initialPrice = 485000000 }: Mortgag
             <div className="bg-white rounded-lg p-3 border border-[rgba(0,0,0,0.06)] flex items-start gap-2.5">
               <Landmark className="w-5 h-5 text-neutral-800 shrink-0 mt-0.5" />
               <p className="text-[10px] text-[#6E6E73] leading-relaxed">
-                Estimated values only. Registration fees, stamp duty (~5-7% in most Indian states) or GST are not included. Rate of {interestRatePercent}% assumed constant.
+                Estimated values only. Local taxes, property transfer tax (PTT) or legal fees are not included. Rate of {interestRatePercent}% assumed constant.
               </p>
             </div>
           </div>

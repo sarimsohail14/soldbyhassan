@@ -21,7 +21,7 @@ import {
 } from 'lucide-react';
 import { Property, PropertyAmenity } from '../types';
 import KmlMap from '../components/KmlMap';
-import { formatRupee } from '../utils';
+import { formatDollar } from '../utils';
 import { AGENT_INFO } from '../data';
 
 interface PropertyDetailProps {
@@ -71,7 +71,7 @@ export default function PropertyDetail({
 
   // Convert standard formatted phone to number digits for wa.me
   const whatsAppPhoneNumber = AGENT_INFO.phone.replace(/[^0-9]/g, "");
-  const whatsAppMessage = `Hi Om Prakash, I am viewing "${property.name}" in ${property.location} and would like to coordinate a viewing of this property.`;
+  const whatsAppMessage = `Hi Hassan Kothiwala, I am viewing "${property.name}" in ${property.location} and would like to coordinate a viewing of this property.`;
   const whatsAppLink = `https://wa.me/${whatsAppPhoneNumber}?text=${encodeURIComponent(whatsAppMessage)}`;
 
   // Icon selector helper for checklist items
@@ -127,7 +127,7 @@ export default function PropertyDetail({
             </span>
             <span className="text-xs text-[#6E6E73] font-medium flex items-center gap-1">
               <MapPin className="w-3.5 h-3.5" />
-              {property.location}, Ranchi
+              {property.location}, Surrey
             </span>
           </div>
           <h1 className="text-3xl md:text-5xl font-display font-extrabold tracking-tightest mt-2">
@@ -141,7 +141,7 @@ export default function PropertyDetail({
         <div className="flex flex-col items-start md:items-end flex-shrink-0">
           <span className="text-[10px] uppercase font-bold tracking-widest text-[#8E8E93]">List Price</span>
           <span className="text-3xl font-display font-black text-[#1D1D1F] mt-1">
-            {formatRupee(property.price)}
+            {formatDollar(property.price)}
           </span>
         </div>
       </div>
@@ -280,7 +280,7 @@ export default function PropertyDetail({
               {property.description}
             </p>
             <p className="text-sm text-[#424245] leading-relaxed font-light">
-              This property stands out for its high build quality and modern layout. The carefully chosen location provides a great balance of private luxury and easy access to Ranchi's main commercial centers.
+              This property stands out for its high build quality and modern layout. The carefully chosen location provides a great balance of private luxury and easy access to Surrey's main commercial centers.
             </p>
           </div>
 
@@ -329,7 +329,7 @@ export default function PropertyDetail({
 
             <div className="space-y-4 text-xs text-[#424245] leading-relaxed font-light border-t border-amber-300/20 pt-4">
               <p>
-                Properties in Ranchi near active infrastructure see much stronger appreciation. This listing is located in a premium sector of <span className="font-semibold text-neutral-900">{property.location}</span>.
+                Properties in Surrey near active infrastructure see much stronger appreciation. This listing is located in a premium sector of <span className="font-semibold text-neutral-900">{property.location}</span>.
               </p>
               <div className="p-4 rounded-2xl bg-white/70 border border-amber-300/20 space-y-2.5">
                 <div className="flex justify-between items-baseline">

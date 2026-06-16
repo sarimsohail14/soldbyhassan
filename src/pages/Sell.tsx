@@ -50,7 +50,7 @@ export default function Sell() {
     },
     {
       title: "Local Knowledge",
-      description: "We have worked in Ranchi's neighborhoods for over 15 years and know every street and locality intimately.",
+      description: "We have worked in Surrey's neighborhoods for over 15 years and know every street and locality intimately.",
       icon: Compass,
       img: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&q=80&w=600"
     },
@@ -216,7 +216,7 @@ export default function Sell() {
                   </div>
                   <h4 className="text-xl font-bold text-[#1D1D1F]">Valuation Scheduled</h4>
                   <p className="text-xs text-[#6E6E73] leading-relaxed">
-                    Your request has been received. Om Prakash will contact you directly to discuss the valuation of your property.
+                    Your request has been received. Hassan Kothiwala will contact you directly to discuss the valuation of your property.
                   </p>
                   <button onClick={() => setIsSuccess(false)} className="bg-[#1D1D1F] text-white hover:bg-[#333336] px-6 py-2 rounded-full text-xs font-semibold transition mt-4">
                     Reset Form
@@ -314,13 +314,13 @@ export default function Sell() {
             <ScrollReveal delay={0.1}>
               <div className="bg-white p-8 md:p-10 rounded-3xl border border-neutral-100 shadow-sm space-y-8 flex flex-col justify-between h-full group hover:shadow-md transition">
                 <p className="text-lg text-[#1D1D1F] leading-relaxed font-light italic">
-                  "Om Prakash represents the singular standard in India. He placed our Malabar Hill penthouse off-market within exactly three weeks under absolute confidentiality. No public listing footprint, no endless walkthroughs, and a flawless premium bidding margin."
+                  "Hassan Kothiwala represents the singular standard in British Columbia. He placed our Surrey City Centre penthouse off-market within exactly three weeks under absolute confidentiality. No public listing footprint, no endless walkthroughs, and a flawless premium bidding margin."
                 </p>
                 <div className="flex items-center gap-4">
                   <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&q=80&w=150&h=150" alt="Ketan Singhal" className="w-12 h-12 rounded-full object-cover shadow-sm group-hover:scale-110 transition" />
                   <div>
                     <h4 className="font-bold text-[#1D1D1F]">Ketan Singhal</h4>
-                    <p className="text-[10px] text-[#6E6E73] font-semibold uppercase tracking-wider mt-0.5">Former Owner, Malabar Crest</p>
+                    <p className="text-[10px] text-[#6E6E73] font-semibold uppercase tracking-wider mt-0.5">Former Owner, Central Crest</p>
                   </div>
                 </div>
               </div>
@@ -329,7 +329,7 @@ export default function Sell() {
             <ScrollReveal delay={0.2}>
               <div className="bg-white p-8 md:p-10 rounded-3xl border border-neutral-100 shadow-sm space-y-8 flex flex-col justify-between h-full group hover:shadow-md transition">
                 <p className="text-lg text-[#1D1D1F] leading-relaxed font-light italic">
-                  "When we moved to liquidate our private collection of Bangalore luxury duplexes, Om Prakash formulated a professional dossier that spoke to strategic family offices directly. His discrete negotiation structure was pristine."
+                  "When we moved to liquidate our private collection of Vancouver luxury duplexes, Hassan Kothiwala formulated a professional dossier that spoke to strategic family offices directly. His discrete negotiation structure was pristine."
                 </p>
                 <div className="flex items-center gap-4">
                   <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=150&h=150" alt="Mohit Goel" className="w-12 h-12 rounded-full object-cover shadow-sm group-hover:scale-110 transition" />

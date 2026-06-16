@@ -7,7 +7,7 @@ import React, { useState } from 'react';
 import { PROPERTIES } from '../data';
 import { Property } from '../types';
 import KmlMap from '../components/KmlMap';
-import { formatRupee } from '../utils';
+import { formatDollar } from '../utils';
 
 interface MapExplorerProps {
   selectedProperty: Property | null;
@@ -33,7 +33,7 @@ export default function MapExplorer({
             Interactive Property Map
           </h1>
           <p className="text-sm text-[#6E6E73] mt-2 max-w-xl leading-relaxed">
-            Explore Ranchi's finest listings mapped dynamically. Click any property house marker to view detailed previews and submit enquiries instantly.
+            Explore Surrey's finest listings mapped dynamically. Click any property house marker to view detailed previews and submit enquiries instantly.
           </p>
         </div>
       </div>
@@ -73,7 +73,7 @@ export default function MapExplorer({
                     <span className="text-[8px] font-bold uppercase tracking-wider text-amber-500 bg-amber-50 px-2 py-0.5 rounded-full">
                       {prop.type}
                     </span>
-                    <span className="text-xs font-bold text-neutral-900">{formatRupee(prop.price)}</span>
+                    <span className="text-xs font-bold text-neutral-900">{formatDollar(prop.price)}</span>
                   </div>
                   <h4 className="text-xs font-bold text-neutral-900 mt-1 truncate">{prop.name}</h4>
                   <p className="text-[9px] text-[#6E6E73] mt-0.5 truncate">{prop.location} &bull; {prop.sqft} sqft</p>
@@ -87,7 +87,7 @@ export default function MapExplorer({
             <div className="lg:hidden p-4 border-t border-neutral-100 bg-white flex flex-col gap-3 flex-shrink-0 select-none">
               <div className="flex justify-between items-baseline min-w-0">
                 <span className="text-xs font-bold text-neutral-900 truncate mr-2">{selectedProperty.name}</span>
-                <span className="text-[10px] font-bold text-[#B08968] flex-shrink-0">{formatRupee(selectedProperty.price)}</span>
+                <span className="text-[10px] font-bold text-[#B08968] flex-shrink-0">{formatDollar(selectedProperty.price)}</span>
               </div>
               <div className="flex gap-2">
                 <button

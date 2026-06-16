@@ -2,6 +2,7 @@ import React, { useState, useEffect, useRef } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { MessageSquare, X, Send, Check } from 'lucide-react';
 import { sendWebhookData } from './WebhookSettings';
+import logoImg from '../assets/logo.jpg';
 
 interface Message {
   id: string;
@@ -37,7 +38,7 @@ export default function ChatWidget() {
         {
           id: '1',
           sender: 'bot',
-          text: 'Hi! Welcome to Ranchi Brothers Estate. Is there anything I can assist you with?',
+          text: 'Hi! Welcome to Sold by Hassan. Is there anything I can assist you with?',
           options: ['Yes', 'Not now']
         }
       ]);
@@ -188,12 +189,10 @@ export default function ChatWidget() {
             {/* Header: Dark background */}
             <div className="bg-[#1D1D1F] p-4 flex items-center justify-between text-white rounded-t-2xl">
               <div className="flex items-center gap-3">
-                <div className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center p-1 border border-white/20">
-                  <span className="font-display font-bold text-lg text-white tracking-widest">RBE</span>
-                </div>
+                <img src={logoImg} alt="Sold by Hassan Logo" className="w-10 h-10 object-contain rounded-lg border border-white/10 bg-white" />
                 <div className="space-y-0.5">
                   <h4 className="text-sm font-bold tracking-tight text-white leading-none">
-                    Ranchi Brothers Support
+                    Sold by Hassan Support
                   </h4>
                   <p className="text-[10px] text-white/80 font-medium">
                     Typically replies in seconds
